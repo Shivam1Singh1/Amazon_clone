@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Amazon clone">
+  <rect width="64" height="64" rx="12" fill="#131921"/>
+  <text x="32" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34"
+        font-weight="700" fill="#ffffff" text-anchor="middle">a</text>
+  <path d="M14 44c11 7 25 7 36 0" stroke="#ff9900" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M48 42l4 2-4 3z" fill="#ff9900"/>
+</svg>

@@ -4,43 +4,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign Up</title>
-    <link rel="stylesheet" href="sign_in.css">
+    <title>Create Account - Amazon Clone</title>
+    <meta name="description" content="Create your Amazon Clone account.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" href="asset/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="auth.css">
 </head>
 
 <body>
-    <a href="/"><img class="logo" src="asset\amazon_logo_dark.png" alt="" width="100px"></a>
-    <div class="signin-container">
-        <h1 class="sigin-title">Sign up</h1>
-        <h5 class="input-lable">Your name</h5>
-        <input type="text" placeholder="Full name">
-        <h5 class="input-lable">Mobile number or Email</h5>
-        <input type="text">
-        <h5 class="input-lable">Password</h5>
-        <input type="password" placeholder="At least 8 characters">
+    <main class="auth-main">
+        <a class="auth-logo" href="index.html" aria-label="Amazon, home">
+            <img src="asset/amazon_logo_dark.png" alt="Amazon" width="100" height="30">
+        </a>
 
-        <button>Continue</button>
-        <p class="signin-condition">By continuing, you agree to Amazon's <span>Conditions of use</span> and <span>
-                Privacy Policy.</span></p>
-        <p class="signin-help">&#9656 <span>Need help</span></p>
-        <hr>
-        <h4>Buying for work ?</h4>
-        <p class="signin-business"><span>Shop on Amazon Business</span></p>
-    </div>
-    <div class="signin-bottom">
-        <hr>
-        <p>Have an account</p>
-        <hr>
-    </div>
-    <a href="./sign_in.html"> <button class="signin-signup-btn">Login with Amazon account</button></a>
-    <footer>
-        <div class="footer-links">
-            <a href="#">Conditions of Use</a>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Help</a>
+        <form class="auth-card" id="auth-form" novalidate>
+            <h1>Create account</h1>
+
+            <div class="auth-field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" placeholder="First and last name"
+                    autocomplete="name" aria-describedby="name-error" required>
+                <p class="auth-error" id="name-error" role="alert"></p>
+            </div>
+
+            <div class="auth-field">
+                <label for="identifier">Mobile number or email</label>
+                <input id="identifier" name="identifier" type="text" autocomplete="username"
+                    aria-describedby="identifier-error" required>
+                <p class="auth-error" id="identifier-error" role="alert"></p>
+            </div>
+
+            <div class="auth-field">
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" placeholder="At least 8 characters"
+                    autocomplete="new-password" aria-describedby="password-hint password-error" required>
+                <p class="auth-hint" id="password-hint">Passwords must be at least 8 characters.</p>
+                <p class="auth-error" id="password-error" role="alert"></p>
+            </div>
+
+            <button class="btn btn-primary btn-square" type="submit">Continue</button>
+
+            <p class="auth-legal">
+                By creating an account, you agree to the
+                <a href="#conditions">Conditions of Use</a> and
+                <a href="#privacy">Privacy Notice</a>.
+            </p>
+
+            <p class="auth-help">
+                <span aria-hidden="true">&#9656;</span>
+                <a class="link" href="#help">Need help?</a>
+            </p>
+
+            <hr>
+
+            <h2>Buying for work?</h2>
+            <p class="auth-business"><a class="link" href="#business">Create a free business account</a></p>
+        </form>
+
+        <p class="auth-divider">Already have an account?</p>
+
+        <a class="btn auth-alt" href="sign_in.html">Sign in to your Amazon account</a>
+    </main>
+
+    <footer class="auth-footer">
+        <div class="auth-footer-links">
+            <a href="#conditions">Conditions of Use</a>
+            <a href="#privacy">Privacy Notice</a>
+            <a href="#help">Help</a>
         </div>
-        <p class="footer-copyright">@1996-2024, Amazon.com, Inc. or its affiliates</p>
+        <p>&copy; 1996&ndash;2024, Amazon.com, Inc. or its affiliates. Demo clone, not affiliated with Amazon.</p>
     </footer>
+
+    <script src="auth.js"></script>
 </body>
 
 </html>
